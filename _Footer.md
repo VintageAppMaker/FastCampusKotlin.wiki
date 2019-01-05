@@ -1,2 +1,4 @@
 ![](http://vintageappmaker.com/wp-content/uploads/2015/03/cropped-logo.png)
-http://vintageappmaker.com
+
+* http://vintageappmaker.com
+* https://vintageappmaker.github.io
