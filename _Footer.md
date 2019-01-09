@@ -1,9 +1,8 @@
 ![](http://vintageappmaker.com/wp-content/uploads/2015/03/cropped-logo.png)
 
-* http://vintageappmaker.com
-* https://vintageappmaker.github.io
-
-[yes24 ](http://www.yes24.com/24/Goods/67533956?Acode=101)
+* [official page](http://vintageappmaker.com)
+* [github blog](https://vintageappmaker.github.io)
+* [yes24](http://www.yes24.com/24/Goods/67533956?Acode=101)
 
 ![](https://t1.daumcdn.net/cfile/tistory/99E82D485C1B024725)
 
