@@ -3,6 +3,7 @@
 * http://vintageappmaker.com
 * https://vintageappmaker.github.io
 
-* [yes24 ](http://www.yes24.com/24/Goods/67533956?Acode=101)
+[yes24 ](http://www.yes24.com/24/Goods/67533956?Acode=101)
+
 ![](https://t1.daumcdn.net/cfile/tistory/99E82D485C1B024725)
 
